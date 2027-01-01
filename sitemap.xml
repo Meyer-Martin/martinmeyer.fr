@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://martinmeyer.fr/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/le-grand-jury/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/segmentation-dmz/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/observabilite/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/plateforme-virtualisation/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/migration-photos/</loc></url>
+  <url><loc>https://martinmeyer.fr/projets/historiques/</loc></url>
+  <url><loc>https://martinmeyer.fr/experiences/hebergeur-cloud/</loc></url>
+  <url><loc>https://martinmeyer.fr/experiences/collectivite/</loc></url>
+  <url><loc>https://martinmeyer.fr/experiences/startup/</loc></url>
+  <url><loc>https://martinmeyer.fr/experiences/alternance/</loc></url>
+  <url><loc>https://martinmeyer.fr/experiences/cloud-public/</loc></url>
+  <url><loc>https://martinmeyer.fr/diagnostics/garbage-collector/</loc></url>
+  <url><loc>https://martinmeyer.fr/diagnostics/efi-shell/</loc></url>
+  <url><loc>https://martinmeyer.fr/diagnostics/cluster-partitionne/</loc></url>
+  <url><loc>https://martinmeyer.fr/diagnostics/carte-reseau/</loc></url>
+  <url><loc>https://martinmeyer.fr/diagnostics/docker-pare-feu/</loc></url>
+  <url><loc>https://martinmeyer.fr/infrastructure/services/</loc></url>
+  <url><loc>https://martinmeyer.fr/infrastructure/supervision/</loc></url>
+  <url><loc>https://martinmeyer.fr/infrastructure/virtualisation/</loc></url>
+  <url><loc>https://martinmeyer.fr/infrastructure/reseau/</loc></url>
+  <url><loc>https://martinmeyer.fr/infrastructure/sauvegardes/</loc></url>
+</urlset>

@@ -1,0 +1,1 @@
+var e=(e,t=document)=>t.querySelector(e),t=(e,t=document)=>[...t.querySelectorAll(e)];function n(e,t=``,n=``){let r=document.createElement(e);return r.textContent=t,n&&(r.className=n),r}function r(e,t){e?.addEventListener(`click`,t),e?.addEventListener(`keydown`,e=>{let{key:n}=e;(n===`Enter`||n===` `)&&(e.preventDefault(),t())})}export{n as i,t as n,r,e as t};

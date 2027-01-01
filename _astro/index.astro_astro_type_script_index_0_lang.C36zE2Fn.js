@@ -1,0 +1,1 @@
+import{n as e,t}from"./dom.BTidrQZS.js";t(`#rand`)?.addEventListener(`click`,()=>{let t=e(`#diagnostics .st a`);t[Math.floor(Math.random()*t.length)]?.click()});
